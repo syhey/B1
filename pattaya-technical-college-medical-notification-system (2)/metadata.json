@@ -1,0 +1,5 @@
+{
+  "name": "Pattaya Technical College Medical Notification System",
+  "description": "A comprehensive medical room management system for Pattaya Technical College. Allows students to report symptoms and administrators to track treatments and status.",
+  "requestFramePermissions": []
+}
